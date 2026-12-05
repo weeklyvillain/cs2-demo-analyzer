@@ -1355,10 +1355,10 @@ dependencies = [
  "anyhow",
  "chrono",
  "cs2da-core",
- "dirs 6.0.0",
+ "dirs 7.0.0",
  "gpui-kit",
  "image",
- "notify 8.2.2",
+ "notify",
  "raw-window-handle",
  "rodio",
  "serde_json",
@@ -1373,7 +1373,7 @@ dependencies = [
  "anyhow",
  "base64 0.23.1",
  "cs2-extractor",
- "dirs 6.0.0",
+ "dirs 7.0.0",
  "opus-pure",
  "rusqlite",
  "serde",
@@ -1470,6 +1470,15 @@ name = "dirs"
 version = "6.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c3e8aa94d75141228480295a7d0e7feb620b1a5ad9f12bc40be62411e38cce4e"
+dependencies = [
+ "dirs-sys 0.5.0",
+]
+
+[[package]]
+name = "dirs"
+version = "7.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "8d57d423b3c82e89b9a24ca3091fee61f456a26edbd28d26c65906f4bc1dcd8f"
 dependencies = [
  "dirs-sys 0.5.0",
 ]
@@ -2272,7 +2281,7 @@ dependencies = [
  "log",
  "presser",
  "thiserror 2.0.21",
- "windows 0.57.0",
+ "windows 0.62.2",
 ]
 
 [[package]]
@@ -2339,7 +2348,7 @@ dependencies = [
  "log",
  "lsp-types",
  "markdown",
- "notify 9.0.0",
+ "notify",
  "num-traits",
  "objc2 0.6.5",
  "objc2-app-kit 0.3.2",
@@ -3536,7 +3545,7 @@ dependencies = [
  "js-sys",
  "log",
  "wasm-bindgen",
- "windows-core 0.57.0",
+ "windows-core 0.62.2",
 ]
 
 [[package]]
@@ -4576,25 +4585,6 @@ version = "1.5.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b11ce00d2594068e8a27c9146fdc5cf9f3ac38eb42c7cd34d05fea618873ac9f"
 dependencies = [
- "windows-sys 0.61.2",
-]
-
-[[package]]
-name = "notify"
-version = "8.2.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c41a04a5f59df9322cc657286dd2d79f90816119b22c5f847607c850110205ab"
-dependencies = [
- "bitflags 2.13.2",
- "inotify",
- "kqueue",
- "libc",
- "log",
- "mio",
- "notify-types",
- "objc2-core-foundation",
- "objc2-core-services",
- "walkdir",
  "windows-sys 0.61.2",
 ]
 
